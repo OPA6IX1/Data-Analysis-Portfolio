@@ -1,0 +1,56 @@
+Transaction ID,Date,Customer Name,Gender,Age,Region,Product,Category,Quantity, Unit Price ,Payment Method,Salesperson,Sales amount,Sales class,DISCOUNT%,10%,DISCOUNTAMOUNT
+TXN021,22-01-26,Kelvin Obi,Male,27,Abuja,Laptop,Computers,1," 180,000 ",Card,Daniel,450000,HIGH,,,45000
+TXN041,11-02-26,Emmanuel James,Male,36,Abuja,Laptop,Computers,1," 95,000 ",Card,Daniel,450000,HIGH,,,45000
+TXN013,14-01-26,Emeka Nwosu,Male,38,Enugu,Laptop,Computers,1," 450,000 ",Transfer,Daniel,450000,HIGH,,,45000
+TXN049,19-02-26,Collins Nwankwo,Male,31,Enugu,Laptop,Computers,1," 15,000 ",Card,Daniel,450000,HIGH,,,45000
+TXN017,18-01-26,Musa Garba,Male,36,Kaduna,Laptop,Computers,1," 180,000 ",Transfer,Daniel,450000,HIGH,,,45000
+TXN029,30-01-26,Sadiq Umar,Male,43,Kaduna,Laptop,Computers,1," 120,000 ",Card,Daniel,450000,HIGH,,,45000
+TXN045,15-02-26,Yusuf Ibrahim,Male,42,Kaduna,Laptop,Computers,1," 25,000 ",Transfer,Daniel,450000,HIGH,,,45000
+TXN009,10-01-26,Yusuf Abdullahi,Male,40,Kano,Laptop,Computers,1," 450,000 ",Card,Daniel,450000,HIGH,,,45000
+TXN025,26-01-26,Abdul Rahman,Male,39,Kano,Laptop,Computers,2," 180,000 ",Transfer,Daniel,900000,HIGH,,,90000
+TXN037,07-02-26,Ahmed Musa,Male,44,Kano,Laptop,Computers,2," 95,000 ",Transfer,Daniel,900000,HIGH,,,90000
+TXN001,03-01-26,Aisha Bello,Female,28,Lagos,Laptop,Computers,1," 450,000 ",Transfer,Daniel,450000,HIGH,10.00%,,45000
+TXN005,06-01-26,Tunde Adeyemi,Male,42,Lagos,Laptop,Computers,2," 450,000 ",Transfer,Daniel,900000,HIGH,,,90000
+TXN033,03-02-26,Femi Adeola,Male,37,Lagos,Laptop,Computers,1," 120,000 ",Cash,Daniel,450000,HIGH,,,45000
+TXN011,12-01-26,Samuel Peter,Male,33,Abuja,Monitor,Accessories,1," 450,000 ",Transfer,David,95000,LOW,,,9500
+TXN027,28-01-26,Daniel Okoro,Male,35,Abuja,Smartphone,Phones,3," 120,000 ",Transfer,David,540000,HIGH,,,54000
+TXN031,01-02-26,Victor Chukwu,Male,33,Abuja,Tablet,Tablets,1," 120,000 ",Card,David,120000,LOW,,,12000
+TXN047,17-02-26,Stephen Okoro,Male,35,Abuja,Monitor,Accessories,1," 25,000 ",Card,David,95000,LOW,,,9500
+TXN003,04-01-26,Chinedu Obi,Male,25,Enugu,Tablet,Tablets,1," 450,000 ",Transfer,David,120000,LOW,,,12000
+TXN019,20-01-26,Peter Umeh,Male,29,Enugu,Mouse,Accessories,5," 180,000 ",Cash,David,75000,LOW,,,7500
+TXN039,09-02-26,Uche Okafor,Male,28,Enugu,Mouse,Accessories,6," 95,000 ",Cash,David,90000,LOW,,,9000
+TXN007,08-01-26,Ibrahim Sani,Male,37,Kaduna,Keyboard,Accessories,3," 450,000 ",Cash,David,75000,LOW,,,7500
+TXN023,24-01-26,Hassan Mohammed,Male,41,Kaduna,Monitor,Accessories,1," 180,000 ",Cash,David,95000,LOW,,,9500
+TXN035,05-02-26,Bashir Lawal,Male,40,Kaduna,Monitor,Accessories,3," 95,000 ",Transfer,David,285000,LOW,,,28500
+TXN043,13-02-26,Ibrahim Bello,Male,39,Kano,Tablet,Tablets,3," 25,000 ",Transfer,David,360000,HIGH,,,36000
+TXN015,16-01-26,John Williams,Male,45,Lagos,Monitor,Accessories,2," 180,000 ",Card,David,190000,LOW,,,19000
+TXN002,03-01-26,Michael Okoro,Male,34,Abuja,Smartphone,Phones,2," 450,000 ",Card,Grace,360000,HIGH,,,36000
+TXN006,07-01-26,Grace Johnson,Female,29,Abuja,Smartphone,Phones,1," 450,000 ",Card,Grace,180000,LOW,,,18000
+TXN034,04-02-26,Janet Okeke,Female,25,Enugu,Keyboard,Accessories,2," 120,000 ",Card,Grace,50000,LOW,,,5000
+TXN014,15-01-26,Halima Bello,Female,26,Kano,Smartphone,Phones,3," 450,000 ",Cash,Grace,540000,HIGH,,,54000
+TXN010,11-01-26,Esther Okafor,Female,27,Lagos,Mouse,Accessories,4," 450,000 ",Cash,Grace,60000,LOW,,,6000
+TXN018,19-01-26,Sharon James,Female,32,Lagos,Smartphone,Phones,2," 180,000 ",Card,Grace,360000,HIGH,,,36000
+TXN022,23-01-26,Joy Emmanuel,Female,30,Lagos,Smartphone,Phones,2," 180,000 ",Transfer,Grace,360000,HIGH,,,36000
+TXN026,27-01-26,Cynthia Obi,Female,28,Lagos,Tablet,Tablets,2," 180,000 ",Card,Grace,240000,LOW,,,24000
+TXN030,31-01-26,Linda Johnson,Female,31,Lagos,Monitor,Accessories,2," 120,000 ",Transfer,Grace,190000,LOW,,,19000
+TXN038,08-02-26,Sarah Williams,Female,32,Lagos,Tablet,Tablets,1," 95,000 ",Card,Grace,120000,LOW,,,12000
+TXN042,12-02-26,Peace Obi,Female,23,Lagos,Monitor,Accessories,2," 95,000 ",Cash,Grace,190000,LOW,,,19000
+TXN046,16-02-26,Anita Joseph,Female,30,Lagos,Keyboard,Accessories,3," 25,000 ",Cash,Grace,75000,LOW,,,7500
+TXN050,20-02-26,Rebecca James,Female,27,Lagos,Tablet,Tablets,2," 15,000 ",Transfer,Grace,240000,LOW,,,24000
+TXN016,17-01-26,Adaobi Okeke,Female,23,Abuja,Keyboard,Accessories,2," 180,000 ",Transfer,Sarah,50000,LOW,,,5000
+TXN036,06-02-26,Chioma Nnamdi,Female,27,Abuja,Smartphone,Phones,1," 95,000 ",Cash,Sarah,180000,LOW,,,18000
+TXN008,09-01-26,Blessing Eze,Female,24,Enugu,Smartphone,Phones,2," 450,000 ",Transfer,Sarah,360000,HIGH,,,36000
+TXN024,25-01-26,Rita Eze,Female,26,Enugu,Keyboard,Accessories,4," 180,000 ",Card,Sarah,100000,LOW,,,10000
+TXN028,29-01-26,Ngozi Eze,Female,24,Enugu,Mouse,Accessories,3," 120,000 ",Cash,Sarah,45000,LOW,,,4500
+TXN044,14-02-26,Mercy Eze,Female,26,Enugu,Smartphone,Phones,2," 25,000 ",Card,Sarah,360000,HIGH,,,36000
+TXN012,13-01-26,Maryam Ibrahim,Female,30,Kaduna,Tablet,Tablets,2," 450,000 ",Card,Sarah,240000,LOW,,,24000
+TXN040,10-02-26,Rukayat Bello,Female,34,Kaduna,Smartphone,Phones,2," 95,000 ",Transfer,Sarah,360000,HIGH,,,36000
+TXN004,05-01-26,Fatima Musa,Female,31,Kano,Monitor,Accessories,2," 450,000 ",Cash,Sarah,190000,LOW,,,19000
+TXN020,21-01-26,Zainab Aliyu,Female,35,Kano,Tablet,Tablets,1," 180,000 ",Transfer,Sarah,120000,LOW,,,12000
+TXN032,02-02-26,Amina Yusuf,Female,29,Kano,Smartphone,Phones,2," 120,000 ",Transfer,Sarah,360000,HIGH,,,36000
+TXN048,18-02-26,Hadiza Sani,Female,28,Kano,Smartphone,Phones,2," 15,000 ",Transfer,Sarah,360000,HIGH,,,36000
+,,,,,,,,," 15,000 ",,,,,,,
+,,,TOTAL,,,,,99,,,,"15,030,000.00",,,,
+LOWEST,,,YOUNGEST,23,,,,1,,,,45000,,,,
+HIGHEST,,,OLDEST,45,,,,6,,,,900000,,,,
+AVERAGE,,,AVERAGE,32.28,,,,,,,,300600,,,,
